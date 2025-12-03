@@ -1,0 +1,31 @@
+body {
+  margin: 20px;
+
+  font-family: "Trebuchet MS", sans-serif;
+}
+
+.foto {
+  height: 150px;
+}
+
+.tarjeta {
+  display: flex;
+  justify-content: space-around;
+
+  background: #ecf39e;
+
+  width: 400px;
+
+  margin: 0 auto;
+
+  color: #132a13;
+
+  padding: 25px 20px;
+
+  border-bottom: solid 8px #90a955;
+  border-top: solid 8px #90a955;
+}
+
+.centro {
+  text-align: center;
+}
